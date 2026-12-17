@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/原则总数-120-2563EB?style=flat-square" alt="120 个软件工程核心原则">
-  <img src="https://img.shields.io/badge/React-19-0F172A?style=flat-square" alt="React 19">
-  <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square" alt="Vite 6">
+  <a href="https://vintlin.com/dev-atlas/"><img src="https://img.shields.io/badge/在线访问-vintlin.com%2Fdev--atlas-2563EB?style=flat-square" alt="在线访问"></a>
+  <img src="https://img.shields.io/badge/原则总数-120-0F172A?style=flat-square" alt="120 个软件工程核心原则">
+  <img src="https://img.shields.io/badge/React-19-646CFF?style=flat-square" alt="React 19">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-059669?style=flat-square" alt="MIT 开源协议"></a>
 </p>
 
-**DevAtlas** 是一份覆盖 **12 大领域、120 个软件工程核心原则**的交互式动态细线图谱——从架构解耦、设计模式、接口契约、数据库优化到高并发缓存、容错安全、可观测性与 AI 编程上下文控制，每条原则均配有专属动态原理图、正反例对比、常见边界误区与权威参考文章。
+**DevAtlas** 是一份覆盖 **12 大领域、120 个软件工程核心原则**的交互式动态细线图谱——从架构解耦、设计模式、接口契约、数据库优化到高并发缓存、容错安全、可观测性与 AI 编程上下文控制，每条原则均配有专属动态原理图、正反例对比、常见边界误区与权威参考文章。在线体验：**[vintlin.com/dev-atlas](https://vintlin.com/dev-atlas/)**。
 
 ## 界面预览
 

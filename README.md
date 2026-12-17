@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Principles-120-2563EB?style=flat-square" alt="120 Software Engineering Principles">
-  <img src="https://img.shields.io/badge/React-19-0F172A?style=flat-square" alt="React 19">
-  <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square" alt="Vite 6">
+  <a href="https://vintlin.com/dev-atlas/"><img src="https://img.shields.io/badge/live-vintlin.com%2Fdev--atlas-2563EB?style=flat-square" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/Principles-120-0F172A?style=flat-square" alt="120 Software Engineering Principles">
+  <img src="https://img.shields.io/badge/React-19-646CFF?style=flat-square" alt="React 19">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-059669?style=flat-square" alt="MIT License"></a>
 </p>
 
-**DevAtlas** is an interactive visual field guide to **120 core software engineering principles** across 12 domains—from architecture decoupling, databases, and caching to resilience, security, observability, and AI-assisted coding. Each principle pairs an animated hairline diagram with plain-language trade-offs, pitfalls, and verified primary references.
+**DevAtlas** is an interactive visual field guide to **120 core software engineering principles** across 12 domains—from architecture decoupling, databases, and caching to resilience, security, observability, and AI-assisted coding. Explore it live at **[vintlin.com/dev-atlas](https://vintlin.com/dev-atlas/)**.
 
 ## Showcase
 
