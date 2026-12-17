@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">DevAtlas: Interactive Hairline Atlas of 120 Software Engineering Principles</title>
+  <desc id="svg-desc">12 engineering domains, 120 animated hairline mechanism diagrams, structured trade-offs, and verified authoritative references.</desc>
+  <defs>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="var(--grid-dot)" />
+    </pattern>
+    <filter id="tactile-shadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#09090B" flood-opacity="0.05" />
+    </filter>
+    <marker id="arrow-neutral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--connector)" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--blue-stroke)" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--amber-stroke)" />
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--emerald-stroke)" />
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--rose-stroke)" />
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--violet-stroke)" />
+    </marker>
+  </defs>
+  <style>
+    :root {
+      --canvas: #FFFFFF; --canvas-border: rgba(9, 9, 11, 0.09);
+      --surface: #FFFFFF; --surface-subtle: #F4F4F2; --surface-muted: #ECECE8;
+      --grid-dot: rgba(24, 24, 27, 0.075); --bevel-top: rgba(255, 255, 255, 0.65);
+      --ink: #09090B; --body: #5C5C66; --muted: #71717A; --subtle: #A1A1AA;
+      --marker: #FFD43B; --marker-ink: #09090B;
+      --border: rgba(9, 9, 11, 0.09); --border-strong: rgba(9, 9, 11, 0.17); --connector: #5C5C66;
+      --hl-hi: #232327; --hl-edge: #A4A4AC; --hl-mid: #C3C3C9; --hl-lo: #E0E0E4; --hl-plate: #FFFFFF;
+      --blue-fill: #EFF6FF; --blue-strong: #DBEAFE; --blue-stroke: #60A5FA; --blue-solid: #2563EB; --blue-text: #1D4ED8;
+      --amber-fill: #FFFBEB; --amber-strong: #FEF3C7; --amber-stroke: #F59E0B; --amber-solid: #D97706; --amber-text: #B45309;
+      --emerald-fill: #ECFDF5; --emerald-strong: #D1FAE5; --emerald-stroke: #34D399; --emerald-solid: #059669; --emerald-text: #047857;
+      --rose-fill: #FFF1F2; --rose-strong: #FFE4E6; --rose-stroke: #FB7185; --rose-solid: #E11D48; --rose-text: #BE123C;
+      --violet-fill: #F5F3FF; --violet-strong: #EDE9FE; --violet-stroke: #A78BFA; --violet-solid: #7C3AED; --violet-text: #6D28D9;
+      --on-solid: #FFFFFF;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --canvas: #050505; --canvas-border: rgba(255, 255, 255, 0.09);
+        --surface: #111113; --surface-subtle: #18181B; --surface-muted: #232329;
+        --grid-dot: rgba(255, 255, 255, 0.08); --bevel-top: rgba(255, 255, 255, 0.06);
+        --ink: #F4F4F5; --body: #A1A1AA; --muted: #71717A; --subtle: #52525B;
+        --marker: #FFD43B; --marker-ink: #18181B;
+        --border: rgba(255, 255, 255, 0.09); --border-strong: rgba(255, 255, 255, 0.18); --connector: #A1A1AA;
+        --hl-hi: #D0D6E0; --hl-edge: #5B5D64; --hl-mid: #3E3E44; --hl-lo: #29292D; --hl-plate: #111113;
+        --blue-fill: rgba(96, 165, 250, 0.16); --blue-strong: rgba(96, 165, 250, 0.24); --blue-stroke: #60A5FA; --blue-solid: #3B82F6; --blue-text: #93C5FD;
+        --amber-fill: rgba(251, 146, 60, 0.16); --amber-strong: rgba(251, 146, 60, 0.24); --amber-stroke: #FB923C; --amber-solid: #F97316; --amber-text: #FDBA74;
+        --emerald-fill: rgba(52, 211, 153, 0.15); --emerald-strong: rgba(52, 211, 153, 0.23); --emerald-stroke: #34D399; --emerald-solid: #10B981; --emerald-text: #6EE7B7;
+        --rose-fill: rgba(251, 113, 133, 0.16); --rose-strong: rgba(251, 113, 133, 0.24); --rose-stroke: #FB7185; --rose-solid: #F43F5E; --rose-text: #FDA4AF;
+        --violet-fill: rgba(167, 139, 250, 0.16); --violet-strong: rgba(167, 139, 250, 0.24); --violet-stroke: #A78BFA; --violet-solid: #8B5CF6; --violet-text: #C4B5FD;
+      }
+    }
+    svg[data-theme="dark"] {
+      --canvas: #050505; --canvas-border: rgba(255, 255, 255, 0.09);
+      --surface: #111113; --surface-subtle: #18181B; --surface-muted: #232329;
+      --grid-dot: rgba(255, 255, 255, 0.08); --bevel-top: rgba(255, 255, 255, 0.06);
+      --ink: #F4F4F5; --body: #A1A1AA; --muted: #71717A; --subtle: #52525B;
+      --marker: #FFD43B; --marker-ink: #18181B;
+      --border: rgba(255, 255, 255, 0.09); --border-strong: rgba(255, 255, 255, 0.18); --connector: #A1A1AA;
+      --hl-hi: #D0D6E0; --hl-edge: #5B5D64; --hl-mid: #3E3E44; --hl-lo: #29292D; --hl-plate: #111113;
+      --blue-fill: rgba(96, 165, 250, 0.16); --blue-strong: rgba(96, 165, 250, 0.24); --blue-stroke: #60A5FA; --blue-solid: #3B82F6; --blue-text: #93C5FD;
+      --amber-fill: rgba(251, 146, 60, 0.16); --amber-strong: rgba(251, 146, 60, 0.24); --amber-stroke: #FB923C; --amber-solid: #F97316; --amber-text: #FDBA74;
+      --emerald-fill: rgba(52, 211, 153, 0.15); --emerald-strong: rgba(52, 211, 153, 0.23); --emerald-stroke: #34D399; --emerald-solid: #10B981; --emerald-text: #6EE7B7;
+      --rose-fill: rgba(251, 113, 133, 0.16); --rose-strong: rgba(251, 113, 133, 0.24); --rose-stroke: #FB7185; --rose-solid: #F43F5E; --rose-text: #FDA4AF;
+      --violet-fill: rgba(167, 139, 250, 0.16); --violet-strong: rgba(167, 139, 250, 0.24); --violet-stroke: #A78BFA; --violet-solid: #8B5CF6; --violet-text: #C4B5FD;
+    }
+    svg, text { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; font-synthesis: none; }
+    text { font-family: "Inter Variable", Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 400; }
+    .t-display { font-size: 24px; font-weight: 500; letter-spacing: -0.02em; fill: var(--ink); }
+    .t-title { font-size: 17px; font-weight: 500; letter-spacing: -0.01em; fill: var(--ink); }
+    .t-heading { font-size: 14px; font-weight: 500; letter-spacing: -0.01em; fill: var(--ink); }
+    .t-body { font-size: 13px; font-weight: 400; fill: var(--body); }
+    .t-sub { font-size: 12.5px; font-weight: 400; fill: var(--muted); }
+    .t-pill { font-size: 12.5px; font-weight: 500; fill: var(--on-solid); }
+    .t-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.01em; fill: var(--body); }
+    .t-mono { font-family: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 400; letter-spacing: 0.02em; fill: var(--muted); }
+    .t-mono-ink { font-family: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 400; letter-spacing: 0.02em; fill: var(--ink); }
+    .t-mono-tag { font-family: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 400; letter-spacing: 0.02em; fill: var(--muted); }
+    .t-mono-lg { font-family: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 15px; font-weight: 400; fill: var(--ink); }
+    .t-marker { font-size: 13px; font-weight: 400; fill: var(--marker-ink); }
+    .ds-marker-path { fill: none; stroke: var(--marker); }
+    .c-ink { fill: var(--ink); } .c-body { fill: var(--body); } .c-muted { fill: var(--muted); }
+    .c-blue { fill: var(--blue-text); } .c-amber { fill: var(--amber-text); } .c-emerald { fill: var(--emerald-text); } .c-rose { fill: var(--rose-text); } .c-violet { fill: var(--violet-text); }
+    .card { fill: var(--surface); stroke: var(--border-strong); stroke-width: 1; filter: url(#tactile-shadow); }
+    .card-subtle { fill: var(--surface-subtle); stroke: var(--border); stroke-width: 1; }
+    .conn { fill: none; stroke: var(--connector); stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; }
+    .conn-dash { fill: none; stroke: var(--connector); stroke-width: 1.15; stroke-dasharray: 5 4; stroke-linecap: round; stroke-linejoin: round; }
+    .chevron { fill: none; stroke: var(--connector); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; }
+    .hl-hi { fill: none; stroke: var(--hl-hi); stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .hl-edge { fill: none; stroke: var(--hl-edge); stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .hl-mid { fill: none; stroke: var(--hl-mid); stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .hl-lo { fill: none; stroke: var(--hl-lo); stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .hl-plate { fill: var(--hl-plate); stroke: var(--hl-edge); stroke-width: 0.9; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .hl-hi-plate { fill: var(--hl-plate); stroke: var(--hl-hi); stroke-width: 0.9; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  </style>
+
+  <!-- Explicit opaque canvas & dot grid -->
+  <rect x="0.5" y="0.5" width="959" height="359" rx="14" fill="var(--canvas)" stroke="var(--canvas-border)" stroke-width="1" />
+  <rect x="1" y="1" width="958" height="358" rx="13.5" fill="url(#dot-grid)" />
+
+  <!-- Left column: identity, thesis, feature chips, planned route -->
+  <g>
+    <rect x="44" y="42" width="248" height="26" rx="13" fill="var(--blue-fill)" stroke="none" />
+    <text x="168" y="59" text-anchor="middle" class="t-mono-tag c-blue">12 DOMAINS · 120 PRINCIPLES</text>
+
+    <text x="44" y="106" class="t-display">DevAtlas</text>
+    <text x="44" y="136" class="t-body">Visual field guide to 120 software engineering</text>
+    <text x="44" y="156" class="t-body">principles with animated hairline diagrams.</text>
+
+    <rect x="44" y="186" width="124" height="30" rx="15" fill="var(--emerald-fill)" stroke="none" />
+    <text x="106" y="205" text-anchor="middle" class="t-tag c-emerald">120 Animated SVGs</text>
+    <rect x="178" y="186" width="114" height="30" rx="15" fill="var(--amber-fill)" stroke="none" />
+    <text x="235" y="205" text-anchor="middle" class="t-tag c-amber">Verified Docs</text>
+    <rect x="302" y="186" width="112" height="30" rx="15" fill="var(--violet-fill)" stroke="none" />
+    <text x="358" y="205" text-anchor="middle" class="t-tag c-violet">Dual Theme</text>
+
+    <g transform="translate(44, 254)">
+      <rect x="0" y="0" width="380" height="44" rx="12" class="card" />
+      <text x="20" y="27" class="t-mono">URL</text>
+      <text x="64" y="27" class="t-mono-ink">https://vintlin.com/dev-atlas/</text>
+    </g>
+  </g>
+
+  <!-- Right column: 2x2 Animated Hairline Atlas Specimen Plate -->
+  <g transform="translate(468, 28)">
+    <rect x="0" y="0" width="448" height="304" rx="14" class="card" />
+
+    <!-- Specimen 1: 05.05 Token Bucket -->
+    <g transform="translate(18, 18)">
+      <rect x="0" y="0" width="200" height="114" rx="10" fill="var(--amber-fill)" stroke="none" />
+      <rect x="14" y="14" width="172" height="68" rx="6" class="hl-plate" />
+      <!-- Bucket outline & tokens -->
+      <path d="M52 30 V66 H98 V30" class="hl-hi" />
+      <circle cx="64" cy="56" r="5" fill="var(--marker)" stroke="none" />
+      <circle cx="75" cy="56" r="5" fill="var(--marker)" stroke="none" />
+      <circle cx="86" cy="56" r="5" fill="var(--marker)" stroke="none" />
+      <circle cx="75" cy="24" r="4" fill="var(--amber-solid)" stroke="none" />
+      <line x1="104" y1="48" x2="150" y2="48" class="conn" marker-end="url(#arrow-amber)" />
+      <rect x="154" y="39" width="22" height="18" rx="4" fill="var(--emerald-fill)" stroke="none" />
+      <text x="165" y="51" text-anchor="middle" class="t-mono-tag c-emerald">OK</text>
+      <text x="14" y="100" class="t-mono-tag c-amber">05.05 TOKEN BUCKET</text>
+    </g>
+
+    <!-- Specimen 2: 07.01 Circuit Breaker -->
+    <g transform="translate(230, 18)">
+      <rect x="0" y="0" width="200" height="114" rx="10" fill="var(--rose-fill)" stroke="none" />
+      <rect x="14" y="14" width="172" height="68" rx="6" class="hl-plate" />
+      <circle cx="52" cy="50" r="4" fill="var(--hl-hi)" />
+      <circle cx="118" cy="50" r="4" fill="var(--hl-edge)" />
+      <line x1="26" y1="50" x2="48" y2="50" class="hl-hi" />
+      <line x1="55" y1="48" x2="106" y2="30" stroke="var(--rose-solid)" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="122" y1="50" x2="168" y2="50" class="conn-dash" />
+      <rect x="128" y="23" width="50" height="18" rx="4" fill="var(--rose-fill)" stroke="none" />
+      <text x="153" y="36" text-anchor="middle" class="t-mono-tag c-rose">OPEN</text>
+      <text x="14" y="100" class="t-mono-tag c-rose">07.01 CIRCUIT BREAKER</text>
+    </g>
+
+    <!-- Specimen 3: 04.02 Leftmost Prefix Index -->
+    <g transform="translate(18, 144)">
+      <rect x="0" y="0" width="200" height="114" rx="10" fill="var(--emerald-fill)" stroke="none" />
+      <rect x="14" y="14" width="172" height="68" rx="6" class="hl-plate" />
+      <rect x="26" y="28" width="38" height="22" rx="4" fill="var(--emerald-fill)" stroke="none" />
+      <text x="45" y="43" text-anchor="middle" class="t-mono-tag c-emerald">A</text>
+      <rect x="70" y="28" width="38" height="22" rx="4" fill="var(--emerald-fill)" stroke="none" />
+      <text x="89" y="43" text-anchor="middle" class="t-mono-tag c-emerald">B</text>
+      <rect x="114" y="28" width="38" height="22" rx="4" fill="var(--surface-subtle)" stroke="none" />
+      <text x="133" y="43" text-anchor="middle" class="t-mono-tag">C</text>
+      <line x1="26" y1="62" x2="108" y2="62" stroke="var(--emerald-solid)" stroke-width="2" stroke-linecap="round" />
+      <text x="160" y="66" text-anchor="middle" class="t-mono-tag c-emerald">HIT</text>
+      <text x="14" y="100" class="t-mono-tag c-emerald">04.02 LEFTMOST INDEX</text>
+    </g>
+
+    <!-- Specimen 4: 10.02 Distributed Tracing -->
+    <g transform="translate(230, 144)">
+      <rect x="0" y="0" width="200" height="114" rx="10" fill="var(--blue-fill)" stroke="none" />
+      <rect x="14" y="14" width="172" height="68" rx="6" class="hl-plate" />
+      <rect x="24" y="25" width="148" height="10" rx="3" fill="var(--blue-fill)" stroke="none" />
+      <rect x="44" y="41" width="94" height="10" rx="3" fill="var(--violet-fill)" stroke="none" />
+      <rect x="76" y="57" width="66" height="10" rx="3" fill="var(--marker)" stroke="none" />
+      <text x="14" y="100" class="t-mono-tag c-blue">10.02 TRACE SPANS</text>
+    </g>
+
+    <!-- Footer divider & summary -->
+    <line x1="18" y1="272" x2="430" y2="272" stroke="var(--border)" stroke-width="1" />
+    <text x="18" y="292" class="t-mono-tag">REACT 19 · TAILWIND V4 · VINT-DRAW</text>
+    <text x="430" y="292" text-anchor="end" class="t-mono-tag">12 × 10 ATLAS</text>
+  </g>
+</svg>
